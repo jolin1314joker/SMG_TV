@@ -1,12 +1,12 @@
 # SMG_TV · 看东方直播解锁
+![GitHub Repo stars](https://img.shields.io/github/stars/jolin1314joker/SMG_TV?style=flat-square)
+![GitHub last commit](https://img.shields.io/github/last-commit/jolin1314joker/SMG_TV?style=flat-square)
+![GitHub license](https://img.shields.io/github/license/jolin1314joker/SMG_TV?style=flat-square)
+
 
 解除 [看看新闻 / 看东方](https://live.kankanews.com/huikan?id=10) 网页端的观看限制：**直播直连、往期节目回看、自动续期、403 自愈**。
 
 脚本不依赖站点打包模块号，也不依赖 `window.JSEncrypt`；地址来自官方 API，签名与解密都在脚本内独立实现。站点前端改版后通常无需改脚本，只有服务端轮换签名密钥或加密公钥时才需要更新常量。
-
-![GitHub Repo stars](https://img.shields.io/github/stars/jolin1314joker/SMG_TV?style=flat-square)
-![GitHub last commit](https://img.shields.io/github/last-commit/jolin1314joker/SMG_TV?style=flat-square)
-![GitHub license](https://img.shields.io/github/license/jolin1314joker/SMG_TV?style=flat-square)
 
 ---
 
